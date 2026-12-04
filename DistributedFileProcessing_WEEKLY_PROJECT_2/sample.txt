@@ -1,0 +1,1 @@
+Distributed file processing uses parallel workers. Each worker processes a text chunk.
